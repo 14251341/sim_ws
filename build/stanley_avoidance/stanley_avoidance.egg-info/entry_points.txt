@@ -1,0 +1,5 @@
+[console_scripts]
+reactive_gap_follow = stanley_avoidance.reactive_gap_follow:main
+stanley2_avoidance = stanley_avoidance.stanley2_avoidance:main
+stanley_avoidance = stanley_avoidance.stanley_avoidance:main
+

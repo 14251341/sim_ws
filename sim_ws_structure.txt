@@ -1,0 +1,250 @@
+.
+├── 0529.txt
+├── build
+│   ├── COLCON_IGNORE
+│   ├── f1tenth_gym_ros
+│   │   ├── build
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_setup_py.sh
+│   │   ├── colcon_command_prefix_setup_py.sh.env
+│   │   ├── f1tenth_gym_ros.egg-info
+│   │   ├── install.log
+│   │   └── prefix_override
+│   ├── navigation
+│   │   ├── build
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_setup_py.sh
+│   │   ├── colcon_command_prefix_setup_py.sh.env
+│   │   ├── install.log
+│   │   ├── navigation.egg-info
+│   │   └── prefix_override
+│   ├── pure_pursuit
+│   │   ├── ament_cmake_core
+│   │   ├── ament_cmake_environment_hooks
+│   │   ├── ament_cmake_index
+│   │   ├── ament_cmake_package_templates
+│   │   ├── ament_cmake_uninstall_target
+│   │   ├── cmake_args.last
+│   │   ├── CMakeCache.txt
+│   │   ├── CMakeFiles
+│   │   ├── cmake_install.cmake
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_build.sh
+│   │   ├── colcon_command_prefix_build.sh.env
+│   │   ├── CTestConfiguration.ini
+│   │   ├── CTestCustom.cmake
+│   │   ├── CTestTestfile.cmake
+│   │   ├── install_manifest.txt
+│   │   ├── Makefile
+│   │   ├── pure_pursuit
+│   │   └── waypoint_visualizer
+│   ├── safety_node
+│   │   ├── ament_cmake_core
+│   │   ├── ament_cmake_environment_hooks
+│   │   ├── ament_cmake_index
+│   │   ├── ament_cmake_package_templates
+│   │   ├── ament_cmake_uninstall_target
+│   │   ├── ament_copyright
+│   │   ├── ament_cppcheck
+│   │   ├── ament_cpplint
+│   │   ├── ament_flake8
+│   │   ├── ament_lint_cmake
+│   │   ├── ament_pep257
+│   │   ├── ament_uncrustify
+│   │   ├── ament_xmllint
+│   │   ├── cmake_args.last
+│   │   ├── CMakeCache.txt
+│   │   ├── CMakeFiles
+│   │   ├── cmake_install.cmake
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_build.sh
+│   │   ├── colcon_command_prefix_build.sh.env
+│   │   ├── CTestConfiguration.ini
+│   │   ├── CTestCustom.cmake
+│   │   ├── CTestTestfile.cmake
+│   │   ├── install_manifest.txt
+│   │   ├── Makefile
+│   │   └── safety_node
+│   ├── stanley_avoidance
+│   │   ├── build
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_setup_py.sh
+│   │   ├── colcon_command_prefix_setup_py.sh.env
+│   │   ├── install.log
+│   │   ├── prefix_override
+│   │   └── stanley_avoidance.egg-info
+│   ├── wall_follow
+│   │   ├── ament_cmake_core
+│   │   ├── ament_cmake_environment_hooks
+│   │   ├── ament_cmake_index
+│   │   ├── ament_cmake_package_templates
+│   │   ├── ament_cmake_uninstall_target
+│   │   ├── ament_copyright
+│   │   ├── ament_cppcheck
+│   │   ├── ament_cpplint
+│   │   ├── ament_flake8
+│   │   ├── ament_lint_cmake
+│   │   ├── ament_pep257
+│   │   ├── ament_uncrustify
+│   │   ├── ament_xmllint
+│   │   ├── cmake_args.last
+│   │   ├── CMakeCache.txt
+│   │   ├── CMakeFiles
+│   │   ├── cmake_install.cmake
+│   │   ├── colcon_build.rc
+│   │   ├── colcon_command_prefix_build.sh
+│   │   ├── colcon_command_prefix_build.sh.env
+│   │   ├── CTestConfiguration.ini
+│   │   ├── CTestCustom.cmake
+│   │   ├── CTestTestfile.cmake
+│   │   ├── install_manifest.txt
+│   │   ├── Makefile
+│   │   └── wall_follow_node
+│   └── waypoint_generator
+│       ├── ament_cmake_core
+│       ├── ament_cmake_environment_hooks
+│       ├── ament_cmake_index
+│       ├── ament_cmake_package_templates
+│       ├── ament_cmake_uninstall_target
+│       ├── cmake_args.last
+│       ├── CMakeCache.txt
+│       ├── CMakeFiles
+│       ├── cmake_install.cmake
+│       ├── colcon_build.rc
+│       ├── colcon_command_prefix_build.sh
+│       ├── colcon_command_prefix_build.sh.env
+│       ├── CTestConfiguration.ini
+│       ├── CTestCustom.cmake
+│       ├── CTestTestfile.cmake
+│       ├── install_manifest.txt
+│       ├── Makefile
+│       ├── waypoint_generator
+│       └── waypoint_visualizer
+├── drive2.txt
+├── drive.txt
+├── frames.gv
+├── frames.pdf
+├── install
+│   ├── COLCON_IGNORE
+│   ├── f1tenth_gym_ros
+│   │   ├── lib
+│   │   └── share
+│   ├── local_setup.bash
+│   ├── local_setup.ps1
+│   ├── local_setup.sh
+│   ├── _local_setup_util_ps1.py
+│   ├── _local_setup_util_sh.py
+│   ├── local_setup.zsh
+│   ├── navigation
+│   │   ├── lib
+│   │   └── share
+│   ├── pure_pursuit
+│   │   ├── lib
+│   │   └── share
+│   ├── safety_node
+│   │   ├── lib
+│   │   └── share
+│   ├── setup.bash
+│   ├── setup.ps1
+│   ├── setup.sh
+│   ├── setup.zsh
+│   ├── stanley_avoidance
+│   │   ├── lib
+│   │   └── share
+│   ├── wall_follow
+│   │   ├── lib
+│   │   └── share
+│   └── waypoint_generator
+│       ├── lib
+│       └── share
+├── log
+│   ├── build_2025-06-30_11-58-10
+│   │   ├── events.log
+│   │   ├── f1tenth_gym_ros
+│   │   ├── logger_all.log
+│   │   ├── navigation
+│   │   ├── pure_pursuit
+│   │   ├── safety_node
+│   │   ├── stanley_avoidance
+│   │   ├── wall_follow
+│   │   └── waypoint_generator
+│   ├── COLCON_IGNORE
+│   ├── latest -> latest_build
+│   └── latest_build -> build_2025-06-30_11-58-10
+├── odom2.txt
+├── odom.txt
+├── sim_ws_structure.txt
+├── src
+│   ├── f1tenth_gym_ros
+│   │   ├── config
+│   │   ├── docker-compose.yml
+│   │   ├── Dockerfile
+│   │   ├── f1tenth_gym_ros
+│   │   ├── f1tenth_gym_ros.png
+│   │   ├── launch
+│   │   ├── LICENSE
+│   │   ├── maps
+│   │   ├── package.xml
+│   │   ├── README.md
+│   │   ├── resource
+│   │   ├── setup.cfg
+│   │   ├── setup.py
+│   │   └── test
+│   ├── navigation
+│   │   ├── launch
+│   │   ├── navigation
+│   │   ├── package.xml
+│   │   ├── resource
+│   │   ├── setup.cfg
+│   │   ├── setup.py
+│   │   └── test
+│   ├── particle_filter
+│   ├── pure_pursuit
+│   │   ├── CMakeLists.txt
+│   │   ├── config
+│   │   ├── include
+│   │   ├── launch
+│   │   ├── LICENSE
+│   │   ├── package.xml
+│   │   ├── racelines
+│   │   ├── src
+│   │   └── USAGE_GUIDE.md
+│   ├── safety_node
+│   │   ├── CMakeLists.txt
+│   │   ├── package.xml
+│   │   ├── README.md
+│   │   ├── safety_node
+│   │   ├── scripts
+│   │   ├── setup.cfg
+│   │   ├── setup.py
+│   │   └── src
+│   ├── stanley_avoidance
+│   │   ├── config
+│   │   ├── launch
+│   │   ├── LICENSE
+│   │   ├── package.xml
+│   │   ├── README.md
+│   │   ├── resource
+│   │   ├── setup.cfg
+│   │   ├── setup.py
+│   │   └── stanley_avoidance
+│   ├── wall_follow
+│   │   ├── CMakeLists.txt
+│   │   ├── img
+│   │   ├── package.xml
+│   │   ├── README.md
+│   │   ├── scripts
+│   │   ├── setup.cfg
+│   │   ├── setup.py
+│   │   ├── src
+│   │   └── wall_follow
+│   └── waypoint_generator
+│       ├── CMakeLists.txt
+│       ├── include
+│       ├── LICENSE
+│       ├── package.xml
+│       └── src
+├── vegas.png
+└── vegas.yaml
+
+127 directories, 120 files

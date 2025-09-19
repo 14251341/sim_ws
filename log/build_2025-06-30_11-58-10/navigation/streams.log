@@ -1,0 +1,33 @@
+[3.080s] Invoking command in '/home/meric/sim_ws/src/navigation': PYTHONPATH=/home/meric/sim_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/meric/sim_ws/install/navigation/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation build --build-base /home/meric/sim_ws/build/navigation/build install --record /home/meric/sim_ws/build/navigation/install.log --install-scripts $base/lib/navigation --single-version-externally-managed install_data
+[3.890s] running egg_info
+[3.890s] creating ../../build/navigation/navigation.egg-info
+[3.890s] writing ../../build/navigation/navigation.egg-info/PKG-INFO
+[3.890s] writing dependency_links to ../../build/navigation/navigation.egg-info/dependency_links.txt
+[3.890s] writing entry points to ../../build/navigation/navigation.egg-info/entry_points.txt
+[3.890s] writing requirements to ../../build/navigation/navigation.egg-info/requires.txt
+[3.891s] writing top-level names to ../../build/navigation/navigation.egg-info/top_level.txt
+[3.891s] writing manifest file '../../build/navigation/navigation.egg-info/SOURCES.txt'
+[3.891s] reading manifest file '../../build/navigation/navigation.egg-info/SOURCES.txt'
+[3.891s] writing manifest file '../../build/navigation/navigation.egg-info/SOURCES.txt'
+[3.891s] running build
+[3.891s] running build_py
+[3.891s] creating /home/meric/sim_ws/build/navigation/build
+[3.892s] creating /home/meric/sim_ws/build/navigation/build/lib
+[3.892s] creating /home/meric/sim_ws/build/navigation/build/lib/navigation
+[3.892s] copying navigation/__init__.py -> /home/meric/sim_ws/build/navigation/build/lib/navigation
+[3.892s] running install
+[3.892s] running install_lib
+[3.892s] creating /home/meric/sim_ws/install/navigation/lib/python3.8/site-packages/navigation
+[3.892s] copying /home/meric/sim_ws/build/navigation/build/lib/navigation/__init__.py -> /home/meric/sim_ws/install/navigation/lib/python3.8/site-packages/navigation
+[3.893s] byte-compiling /home/meric/sim_ws/install/navigation/lib/python3.8/site-packages/navigation/__init__.py to __init__.cpython-38.pyc
+[3.893s] running install_data
+[3.893s] creating /home/meric/sim_ws/install/navigation/share/ament_index
+[3.893s] creating /home/meric/sim_ws/install/navigation/share/ament_index/resource_index
+[3.893s] creating /home/meric/sim_ws/install/navigation/share/ament_index/resource_index/packages
+[3.893s] copying resource/navigation -> /home/meric/sim_ws/install/navigation/share/ament_index/resource_index/packages
+[3.893s] copying package.xml -> /home/meric/sim_ws/install/navigation/share/navigation
+[3.893s] running install_egg_info
+[3.893s] Copying ../../build/navigation/navigation.egg-info to /home/meric/sim_ws/install/navigation/lib/python3.8/site-packages/navigation-0.0.0-py3.8.egg-info
+[3.894s] running install_scripts
+[3.894s] writing list of installed files to '/home/meric/sim_ws/build/navigation/install.log'
+[3.969s] Invoked command in '/home/meric/sim_ws/src/navigation' returned '0': PYTHONPATH=/home/meric/sim_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/meric/sim_ws/install/navigation/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation build --build-base /home/meric/sim_ws/build/navigation/build install --record /home/meric/sim_ws/build/navigation/install.log --install-scripts $base/lib/navigation --single-version-externally-managed install_data

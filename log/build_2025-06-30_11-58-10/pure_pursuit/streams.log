@@ -1,0 +1,88 @@
+[1.183s] Invoking command in '/home/meric/sim_ws/build/pure_pursuit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake /home/meric/sim_ws/src/pure_pursuit -DCMAKE_INSTALL_PREFIX=/home/meric/sim_ws/install/pure_pursuit
+[1.792s] -- The C compiler identification is GNU 9.4.0
+[1.792s] -- The CXX compiler identification is GNU 9.4.0
+[1.792s] -- Check for working C compiler: /usr/bin/cc
+[1.792s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.793s] -- Detecting C compiler ABI info
+[1.892s] -- Detecting C compiler ABI info - done
+[1.918s] -- Detecting C compile features
+[1.920s] -- Detecting C compile features - done
+[1.926s] -- Check for working CXX compiler: /usr/bin/c++
+[2.141s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[2.144s] -- Detecting CXX compiler ABI info
+[2.377s] -- Detecting CXX compiler ABI info - done
+[2.399s] -- Detecting CXX compile features
+[2.401s] -- Detecting CXX compile features - done
+[2.417s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.531s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.532s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.170s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[3.350s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.385s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[3.707s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[3.791s] -- Found FastRTPS: /opt/ros/foxy/include  
+[4.075s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.238s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[4.243s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.246s] -- Looking for pthread.h
+[4.409s] -- Looking for pthread.h - found
+[4.409s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.575s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[4.576s] -- Looking for pthread_create in pthreads
+[4.714s] -- Looking for pthread_create in pthreads - not found
+[4.714s] -- Looking for pthread_create in pthread
+[4.872s] -- Looking for pthread_create in pthread - found
+[4.875s] -- Found Threads: TRUE  
+[5.240s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[5.246s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[5.320s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[5.479s] -- Found ackermann_msgs: 2.0.2 (/opt/ros/foxy/share/ackermann_msgs/cmake)
+[5.554s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[5.710s] -- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+[5.875s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[5.888s] -- Found Eigen3: TRUE (found version "3.3.7") 
+[5.898s] -- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+[6.851s] -- Configuring done
+[6.896s] -- Generating done
+[6.915s] -- Build files have been written to: /home/meric/sim_ws/build/pure_pursuit
+[6.952s] Invoked command in '/home/meric/sim_ws/build/pure_pursuit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake /home/meric/sim_ws/src/pure_pursuit -DCMAKE_INSTALL_PREFIX=/home/meric/sim_ws/install/pure_pursuit
+[6.954s] Invoking command in '/home/meric/sim_ws/build/pure_pursuit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake --build /home/meric/sim_ws/build/pure_pursuit -- -j6 -l6
+[7.048s] [35m[1mScanning dependencies of target waypoint_visualizer[0m
+[7.049s] [35m[1mScanning dependencies of target pure_pursuit[0m
+[7.153s] [ 25%] [32mBuilding CXX object CMakeFiles/waypoint_visualizer.dir/src/waypoint_visualizer.cpp.o[0m
+[7.289s] [ 50%] [32mBuilding CXX object CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o[0m
+[16.058s] [ 75%] [32m[1mLinking CXX executable waypoint_visualizer[0m
+[16.692s] [ 75%] Built target waypoint_visualizer
+[27.476s] [100%] [32m[1mLinking CXX executable pure_pursuit[0m
+[28.177s] [100%] Built target pure_pursuit
+[28.204s] Invoked command in '/home/meric/sim_ws/build/pure_pursuit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake --build /home/meric/sim_ws/build/pure_pursuit -- -j6 -l6
+[28.211s] Invoking command in '/home/meric/sim_ws/build/pure_pursuit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake --install /home/meric/sim_ws/build/pure_pursuit
+[28.230s] -- Install configuration: ""
+[28.231s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit
+[28.236s] -- Set runtime path of "/home/meric/sim_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit" to ""
+[28.236s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer
+[28.238s] -- Set runtime path of "/home/meric/sim_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer" to ""
+[28.238s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/launch
+[28.238s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit_launch.py
+[28.239s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit.rviz
+[28.239s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit_launch.py
+[28.240s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit.rviz
+[28.240s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/config
+[28.241s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/config/config.yaml
+[28.241s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/config/sim_config.yaml
+[28.241s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/ament_index/resource_index/package_run_dependencies/pure_pursuit
+[28.242s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/ament_index/resource_index/parent_prefix_path/pure_pursuit
+[28.242s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.sh
+[28.243s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.dsv
+[28.243s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/environment/path.sh
+[28.243s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/environment/path.dsv
+[28.244s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/local_setup.bash
+[28.244s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/local_setup.sh
+[28.244s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/local_setup.zsh
+[28.244s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/local_setup.dsv
+[28.245s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/package.dsv
+[28.245s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/ament_index/resource_index/packages/pure_pursuit
+[28.245s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig.cmake
+[28.246s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig-version.cmake
+[28.246s] -- Installing: /home/meric/sim_ws/install/pure_pursuit/share/pure_pursuit/package.xml
+[28.253s] Invoked command in '/home/meric/sim_ws/build/pure_pursuit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/meric/sim_ws/install/stanley_avoidance:/home/meric/sim_ws/install/slam:/home/meric/sim_ws/install/navigation:/home/meric/sim_ws/install/f1tenth_gym_ros:/home/meric/f1tenth_ws/install/f1tenth_stack:/home/meric/f1tenth_ws/install/joy_teleop:/home/meric/f1tenth_ws/install/stanley_avoidance:/home/meric/f1tenth_ws/install/stanley2_avoidance:/home/meric/f1tenth_ws/install/slam:/home/meric/f1tenth_ws/install/particle_filter:/home/meric/f1tenth_ws/install/mouse_teleop:/home/meric/f1tenth_ws/install/key_teleop:/opt/ros/foxy /usr/bin/cmake --install /home/meric/sim_ws/build/pure_pursuit
